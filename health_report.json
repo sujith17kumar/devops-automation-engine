@@ -1,72 +1,11 @@
 {
-  "timestamp": "26-08-28T17:06:02Z",
-  "status": "SUCCESS",
-  "metrics": {
-   "memory":  {
-    "total_mb": 13279,
-    "used_mb": 2086,
-    "free_mb": 9010
-   }
-   "cpu": {
-     "usage_percentange": 11
-   },
-   "disk": {
-     "root_used_percentage": 7
-   }
-  },
-  "open_ports": [
-  "53",
-  "323",
-  "546",
-  "631",
-  "5353",
-  "57241"
-]
- }
- EOF
-echo "Health report successfully generated at health_report.json"
-
-
-#!/usr/bin/env bash
-set -euo pipefail
-
-# 1. Fetch Timestamp
-TIMESTAMP=2026-08-28T17:06:02Z
-
-# 2. Gather Memory Metrics (in MB)
-TOTAL_RAM=13279
-USED_RAM=2088
-FREE_RAM=9008
-
-# 3. Gather Root Disk Usage (%)
-DISK_USAGE=7
-
-# 4. Gather CPU Usage (%)
-CPU_IDLE=92
-CPU_USAGE=11
-
-# 5. Gather Open Listening Ports as a JSON array
-OPEN_PORTS=[
-  "53",
-  "323",
-  "546",
-  "631",
-  "5353",
-  "57241"
-]
-
-# 6. Generate JSON Report
-REPORT_FILE="health_report.json"
-
-cat <<EOF > "health_report.json"
-{
-  "timestamp": "26-08-28T17:06:02Z",
+  "timestamp": "2026-08-28T17:33:25Z",
   "status": "SUCCESS",
   "metrics": {
     "memory": {
       "total_mb": 13279,
-      "used_mb": 2086,
-      "free_mb": 9010
+      "used_mb": 2338,
+      "free_mb": 8216
     },
     "cpu": {
       "usage_percentage": 11
@@ -81,6 +20,7 @@ cat <<EOF > "health_report.json"
   "546",
   "631",
   "5353",
-  "57241"
+  "35180",
+  "60774"
 ]
 }
